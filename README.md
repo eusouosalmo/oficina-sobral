@@ -1,0 +1,16 @@
+# oficina-sobral
+
+App construído pela turma da oficina Do Prompt ao Deploy, na Cadeia Criativa de Sobral.
+
+No ar: https://eusouosalmo.github.io/oficina-sobral/
+
+O tema do app é decidido pela turma. Por enquanto a página só lista os itens de exemplo de `dados/itens.json`.
+
+## Rodar
+
+Precisa do Node (versão LTS).
+
+- Testes: `npm test`
+- Ver no navegador: `npx serve .` e abrir o endereço que aparecer. Abrir o `index.html` direto como arquivo não funciona.
+
+As regras para quem contribui (pessoa ou agente) estão em [AGENTS.md](AGENTS.md).

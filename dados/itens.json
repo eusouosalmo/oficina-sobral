@@ -1,0 +1,20 @@
+[
+  {
+    "titulo": "Exemplo de item 2",
+    "data": "2026-12-20",
+    "local": "Local de exemplo B",
+    "descricao": "Descrição curta do segundo item de exemplo."
+  },
+  {
+    "titulo": "Exemplo de item 1",
+    "data": "2026-12-18",
+    "local": "Local de exemplo A",
+    "descricao": "Descrição curta do primeiro item de exemplo."
+  },
+  {
+    "titulo": "Exemplo de item 3",
+    "data": "2027-01-10",
+    "local": "Local de exemplo C",
+    "descricao": "Descrição curta do terceiro item de exemplo."
+  }
+]

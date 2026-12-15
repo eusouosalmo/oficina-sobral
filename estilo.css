@@ -1,0 +1,91 @@
+:root {
+  color-scheme: light dark;
+  --fundo: #f6f5f2;
+  --cartao: #ffffff;
+  --texto: #1f1f1f;
+  --suave: #5c5c5c;
+  --destaque: #b4461f;
+  --borda: #e2dfd8;
+  --erro: #b00020;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --fundo: #151515;
+    --cartao: #212121;
+    --texto: #f0f0f0;
+    --suave: #b5b5b5;
+    --destaque: #f08a5d;
+    --borda: #333333;
+    --erro: #ff7b7b;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 1.5rem 1rem 3rem;
+  background: var(--fundo);
+  color: var(--texto);
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 1.0625rem;
+  line-height: 1.5;
+}
+
+header,
+main {
+  max-width: 40rem;
+  margin: 0 auto;
+}
+
+h1 {
+  margin: 0 0 0.25rem;
+  font-size: 1.75rem;
+  color: var(--destaque);
+}
+
+header p {
+  margin: 0 0 1.5rem;
+  color: var(--suave);
+}
+
+.lista {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 1rem;
+}
+
+.cartao {
+  background: var(--cartao);
+  border: 1px solid var(--borda);
+  border-radius: 0.75rem;
+  padding: 1rem 1.25rem;
+}
+
+.cartao h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.25rem;
+}
+
+.cartao p {
+  margin: 0.25rem 0 0;
+}
+
+.detalhes {
+  color: var(--suave);
+  font-size: 0.95rem;
+}
+
+#mensagem:empty {
+  display: none;
+}
+
+#mensagem.erro {
+  color: var(--erro);
+  font-weight: 600;
+}
