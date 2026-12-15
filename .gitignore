@@ -1,2 +1,8 @@
 node_modules/
 .DS_Store
+
+# configuração local de agentes e skills de cada pessoa
+.claude/settings.local.json
+.claude/skills/
+.agents/
+skills-lock.json

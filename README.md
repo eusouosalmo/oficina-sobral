@@ -11,6 +11,8 @@ O tema do app é decidido pela turma. Por enquanto a página só lista os itens 
 Precisa do Node (versão LTS).
 
 - Testes: `npm test`
-- Ver no navegador: `npx serve .` e abrir o endereço que aparecer. Abrir o `index.html` direto como arquivo não funciona.
+- Ver no navegador: `npx serve .` e abrir o endereço que aparecer. Na primeira vez ele baixa o `serve` e pergunta se pode continuar (precisa de internet). Abrir o `index.html` direto como arquivo não funciona.
+
+No Windows, se o PowerShell disser que a execução de scripts está desabilitada, rode uma vez `Set-ExecutionPolicy -Scope CurrentUser RemoteSigned` (ou use `npm.cmd test` e `npx.cmd serve .`).
 
 As regras para quem contribui (pessoa ou agente) estão em [AGENTS.md](AGENTS.md).

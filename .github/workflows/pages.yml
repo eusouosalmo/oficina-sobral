@@ -3,15 +3,11 @@ name: Testes e deploy
 on:
   push:
     branches: [main]
+  pull_request:
   workflow_dispatch:
 
 permissions:
   contents: read
-
-# Um deploy de cada vez; não cancela um deploy que já começou.
-concurrency:
-  group: pages
-  cancel-in-progress: false
 
 jobs:
   testes:
@@ -25,8 +21,13 @@ jobs:
 
   deploy:
     needs: testes
-    # No plano gratuito o Pages só publica repositório público; em repositório privado este job é pulado.
-    if: github.event.repository.private == false
+    # Só publica em push na main (PR só roda os testes). No plano gratuito o Pages só publica
+    # repositório público; em repositório privado este job é pulado.
+    if: github.event_name != 'pull_request' && github.event.repository.private == false
+    # Um deploy de cada vez; não cancela um deploy que já começou.
+    concurrency:
+      group: pages
+      cancel-in-progress: false
     runs-on: ubuntu-latest
     permissions:
       contents: read

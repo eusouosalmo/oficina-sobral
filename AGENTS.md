@@ -19,12 +19,14 @@ HTML, CSS e JavaScript puros (módulos ES), sem etapa de build e sem dependênci
 | `src/itens.js` | Funções puras sobre os itens (ordenar, formatar). Sem DOM |
 | `src/app.js` | Busca o JSON, usa `itens.js` e desenha a lista na página |
 | `dados/itens.json` | Os dados do app |
-| `test/` | Testes (`node:test` e `node:assert`) |
-| `.github/workflows/pages.yml` | Roda os testes e publica no GitHub Pages a cada push na `main` |
+| `test/` | Testes (`node:test` e `node:assert`). Arquivos de teste terminam em `.test.js`; todo `.js` nesta pasta roda como teste, então utilitários ficam fora dela |
+| `.github/workflows/pages.yml` | Roda os testes em todo pull request e publica no GitHub Pages a cada push na `main` |
 
 ## Regras
 
+- Trabalhe sempre num branch próprio; nunca faça push direto na `main`.
 - Todo ticket entra por um pull request contra a `main`, com `npm test` passando.
 - Nada de etapa de build nem de dependência nova sem perguntar antes.
 - Os dados ficam em `dados/`.
+- Não inclua no pull request arquivos de configuração do seu agente ou das suas skills (por exemplo `.claude/`, `.agents/`, `skills-lock.json`).
 - Lógica vai em funções puras em `src/itens.js`, cada uma com teste em `test/`. O `src/app.js` só liga essas funções à página.
