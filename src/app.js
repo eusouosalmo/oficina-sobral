@@ -20,7 +20,7 @@ import { filtrarProximos } from './filtrarProximos.js';
 
 import { filtrarDaSemana } from './filtrarDaSemana.js';
 
-const formatarHorario = (data) => ''; // ticket 7: troque esta linha por import { formatarHorario } from './formatarHorario.js';
+import { formatarHorario } from './formatarHorario.js';
 
 const formatarPreco = (evento) => ''; // ticket 8: troque esta linha por import { formatarPreco } from './formatarPreco.js';
 
