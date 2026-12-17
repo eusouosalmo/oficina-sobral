@@ -12,7 +12,7 @@ const filtrarPorCategoria = (eventos, categoria) => eventos; // ticket 1: troque
 
 const listarCategorias = (eventos) => []; // ticket 2: troque esta linha por import { listarCategorias } from './listarCategorias.js';
 
-const buscarPorTexto = (eventos, termo) => eventos; // ticket 3: troque esta linha por import { buscarPorTexto } from './buscarPorTexto.js';
+import { buscarPorTexto } from './buscarPorTexto.js';
 
 const filtrarGratuitos = (eventos) => eventos; // ticket 4: troque esta linha por import { filtrarGratuitos } from './filtrarGratuitos.js';
 
