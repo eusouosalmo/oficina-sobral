@@ -16,7 +16,8 @@ HTML, CSS e JavaScript puros (módulos ES), sem etapa de build e sem dependênci
 |---|---|
 | `index.html` | A página |
 | `estilo.css` | O visual |
-| `src/itens.js` | Funções puras sobre os itens (ordenar, formatar). Sem DOM |
+| `src/itens.js` | Funções puras da base (ordenar, formatar). Sem DOM |
+| `src/<funcao>.js` | Uma função pura por arquivo, uma por ticket. Sem DOM |
 | `src/app.js` | Busca o JSON, usa `itens.js` e desenha a lista na página |
 | `dados/itens.json` | Os dados do app |
 | `test/` | Testes (`node:test` e `node:assert`). Arquivos de teste terminam em `.test.js`; todo `.js` nesta pasta roda como teste, então utilitários ficam fora dela |
@@ -29,4 +30,5 @@ HTML, CSS e JavaScript puros (módulos ES), sem etapa de build e sem dependênci
 - Nada de etapa de build nem de dependência nova sem perguntar antes.
 - Os dados ficam em `dados/`.
 - Não inclua no pull request arquivos de configuração do seu agente ou das suas skills (por exemplo `.claude/`, `.agents/`, `skills-lock.json`).
-- Lógica vai em funções puras em `src/itens.js`, cada uma com teste em `test/`. O `src/app.js` só liga essas funções à página.
+- Lógica nova vai numa função pura por arquivo: `src/<funcao>.js`, com o teste em `test/<funcao>.test.js`. Assim cada ticket mexe nos seus próprios arquivos e os pull requests não entram em conflito.
+- O `src/app.js` só liga as funções à página. Cada ticket mexe apenas no seu ponto marcado (`// ticket N: ...`), sem alterar as linhas em volta.
