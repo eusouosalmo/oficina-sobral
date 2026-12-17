@@ -1,20 +1,74 @@
 [
   {
-    "titulo": "Exemplo de item 2",
-    "data": "2026-12-20",
-    "local": "Local de exemplo B",
-    "descricao": "Descrição curta do segundo item de exemplo."
+    "titulo": "[FICTÍCIO] Concerto de fim de ano da Orquestra Jovem",
+    "data": "2026-12-20T19:30",
+    "local": "Theatro São João",
+    "descricao": "Evento fictício de exemplo: repertório natalino e música nordestina.",
+    "categoria": "música",
+    "gratuito": true,
+    "preco": null
   },
   {
-    "titulo": "Exemplo de item 1",
-    "data": "2026-12-18",
-    "local": "Local de exemplo A",
-    "descricao": "Descrição curta do primeiro item de exemplo."
+    "titulo": "[FICTÍCIO] Recital de violão e viola caipira",
+    "data": "2026-12-12T19:00",
+    "local": "Teatro Apolo",
+    "descricao": "Evento fictício de exemplo: duo de cordas com clássicos do sertão.",
+    "categoria": "música",
+    "gratuito": false,
+    "preco": 25
   },
   {
-    "titulo": "Exemplo de item 3",
-    "data": "2027-01-10",
-    "local": "Local de exemplo C",
-    "descricao": "Descrição curta do terceiro item de exemplo."
+    "titulo": "[FICTÍCIO] Sessão de curtas cearenses",
+    "data": "2026-12-18T18:30",
+    "local": "Casa da Cultura de Sobral",
+    "descricao": "Evento fictício de exemplo: curtas de realizadores do interior na sala Falb Rangel, com conversa no fim.",
+    "categoria": "cinema",
+    "gratuito": true,
+    "preco": null
+  },
+  {
+    "titulo": "[FICTÍCIO] Exposição: o céu de 1919",
+    "data": "2026-12-21",
+    "local": "Museu do Eclipse",
+    "descricao": "Evento fictício de exemplo: fotos e instrumentos da observação do eclipse que testou a relatividade.",
+    "categoria": "exposição",
+    "gratuito": true,
+    "preco": null
+  },
+  {
+    "titulo": "[FICTÍCIO] Peça infantil: O menino e o rio Acaraú",
+    "data": "2026-12-23T16:00",
+    "local": "Theatro São João",
+    "descricao": "Evento fictício de exemplo: espetáculo para crianças sobre a história da cidade.",
+    "categoria": "teatro",
+    "gratuito": false,
+    "preco": null
+  },
+  {
+    "titulo": "[FICTÍCIO] Encontro de bois e reisados",
+    "data": "2027-01-06T18:00",
+    "local": "Boulevard do Arco Nossa Senhora de Fátima",
+    "descricao": "Evento fictício de exemplo: grupos do ciclo natalino se apresentam no Dia de Reis.",
+    "categoria": "cultura popular",
+    "gratuito": true,
+    "preco": null
+  },
+  {
+    "titulo": "[FICTÍCIO] Oficina de pintura geométrica",
+    "data": "2027-01-09T14:00",
+    "local": "Museu Madi Sobral",
+    "descricao": "Evento fictício de exemplo: oficina inspirada no acervo de arte abstrata do museu.",
+    "categoria": "oficina",
+    "gratuito": false,
+    "preco": 30
+  },
+  {
+    "titulo": "[FICTÍCIO] Clube de leitura: autores sobralenses",
+    "data": "2027-01-21T19:00",
+    "local": "Biblioteca Municipal Lustosa da Costa",
+    "descricao": "Evento fictício de exemplo: conversa sobre um livro de autor da região. Inscrição com material incluso.",
+    "categoria": "literatura",
+    "gratuito": false,
+    "preco": 12.5
   }
 ]
