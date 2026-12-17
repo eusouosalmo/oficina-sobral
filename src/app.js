@@ -10,7 +10,7 @@ import { agoraISO } from './agoraISO.js';
 
 const filtrarPorCategoria = (eventos, categoria) => eventos; // ticket 1: troque esta linha por import { filtrarPorCategoria } from './filtrarPorCategoria.js';
 
-const listarCategorias = (eventos) => []; // ticket 2: troque esta linha por import { listarCategorias } from './listarCategorias.js';
+import { listarCategorias } from './listarCategorias.js';
 
 const buscarPorTexto = (eventos, termo) => eventos; // ticket 3: troque esta linha por import { buscarPorTexto } from './buscarPorTexto.js';
 
