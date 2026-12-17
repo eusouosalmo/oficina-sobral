@@ -11,7 +11,7 @@
   {
     "titulo": "[FICTÍCIO] Recital de violão e viola caipira",
     "data": "2026-12-12T19:00",
-    "local": "Theatro São João",
+    "local": "Teatro Apolo",
     "descricao": "Evento fictício de exemplo: duo de cordas com clássicos do sertão.",
     "categoria": "música",
     "gratuito": false,
@@ -38,7 +38,7 @@
   {
     "titulo": "[FICTÍCIO] Peça infantil: O menino e o rio Acaraú",
     "data": "2026-12-23T16:00",
-    "local": "Teatro Apolo",
+    "local": "Theatro São João",
     "descricao": "Evento fictício de exemplo: espetáculo para crianças sobre a história da cidade.",
     "categoria": "teatro",
     "gratuito": false,
