@@ -16,7 +16,7 @@ import { buscarPorTexto } from './buscarPorTexto.js';
 
 import { filtrarGratuitos } from './filtrarGratuitos.js';
 
-const filtrarProximos = (eventos, agora) => eventos; // ticket 5: troque esta linha por import { filtrarProximos } from './filtrarProximos.js';
+import { filtrarProximos } from './filtrarProximos.js';
 
 const filtrarDaSemana = (eventos, hoje) => eventos; // ticket 6: troque esta linha por import { filtrarDaSemana } from './filtrarDaSemana.js';
 
