@@ -24,7 +24,7 @@ import { formatarHorario } from './formatarHorario.js';
 
 import { formatarPreco } from './formatarPreco.js';
 
-const agruparPorLocal = (eventos) => ({}); // ticket 9: troque esta linha por import { agruparPorLocal } from './agruparPorLocal.js';
+import { agruparPorLocal } from './agruparPorLocal.js';
 
 const formulario = document.querySelector('#filtros');
 const campoCategoria = document.querySelector('#categoria');
