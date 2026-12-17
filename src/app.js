@@ -18,7 +18,7 @@ import { filtrarGratuitos } from './filtrarGratuitos.js';
 
 import { filtrarProximos } from './filtrarProximos.js';
 
-const filtrarDaSemana = (eventos, hoje) => eventos; // ticket 6: troque esta linha por import { filtrarDaSemana } from './filtrarDaSemana.js';
+import { filtrarDaSemana } from './filtrarDaSemana.js';
 
 const formatarHorario = (data) => ''; // ticket 7: troque esta linha por import { formatarHorario } from './formatarHorario.js';
 
