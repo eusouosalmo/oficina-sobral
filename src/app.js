@@ -8,7 +8,7 @@ import { agoraISO } from './agoraISO.js';
 // O resto da página já chama as funções. Não apague as linhas em branco entre os pontos:
 // são elas que deixam os 9 pull requests entrarem sem conflito.
 
-const filtrarPorCategoria = (eventos, categoria) => eventos; // ticket 1: troque esta linha por import { filtrarPorCategoria } from './filtrarPorCategoria.js';
+import { filtrarPorCategoria } from './filtrarPorCategoria.js';
 
 const listarCategorias = (eventos) => []; // ticket 2: troque esta linha por import { listarCategorias } from './listarCategorias.js';
 
