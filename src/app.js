@@ -22,7 +22,7 @@ const filtrarDaSemana = (eventos, hoje) => eventos; // ticket 6: troque esta lin
 
 const formatarHorario = (data) => ''; // ticket 7: troque esta linha por import { formatarHorario } from './formatarHorario.js';
 
-const formatarPreco = (evento) => ''; // ticket 8: troque esta linha por import { formatarPreco } from './formatarPreco.js';
+import { formatarPreco } from './formatarPreco.js';
 
 const agruparPorLocal = (eventos) => ({}); // ticket 9: troque esta linha por import { agruparPorLocal } from './agruparPorLocal.js';
 
