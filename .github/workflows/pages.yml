@@ -21,9 +21,10 @@ jobs:
 
   deploy:
     needs: testes
-    # Só publica em push na main (PR só roda os testes). No plano gratuito o Pages só publica
-    # repositório público; em repositório privado este job é pulado.
-    if: github.event_name != 'pull_request' && github.event.repository.private == false
+    # Só publica a partir da main: PR só roda os testes, e rodar o workflow à mão em outro branch
+    # não tenta publicar. No plano gratuito o Pages só publica repositório público; em repositório
+    # privado este job é pulado.
+    if: github.ref == 'refs/heads/main' && github.event_name != 'pull_request' && github.event.repository.private == false
     # Um deploy de cada vez; não cancela um deploy que já começou.
     concurrency:
       group: pages

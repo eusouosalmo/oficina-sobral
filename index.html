@@ -3,18 +3,55 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>App da turma · Oficina Do Prompt ao Deploy</title>
+    <title>Agenda cultural de Sobral · Oficina Do Prompt ao Deploy</title>
     <link rel="stylesheet" href="estilo.css">
     <script type="module" src="src/app.js"></script>
   </head>
   <body>
     <header>
-      <h1>App da turma</h1>
-      <p>Feito na oficina Do Prompt ao Deploy, na Cadeia Criativa de Sobral.</p>
+      <h1>Agenda cultural de Sobral</h1>
+      <p>Música, teatro, cinema, exposições e cultura popular na cidade, num lugar só. Feita pela turma da oficina Do Prompt ao Deploy, na Cadeia Criativa de Sobral.</p>
+      <p class="aviso"><strong>Atenção:</strong> os eventos desta página são exemplos fictícios, criados para a oficina. Os locais existem, mas esses eventos não vão acontecer.</p>
     </header>
 
     <main>
-      <p id="mensagem" role="status">Carregando itens…</p>
+      <form id="filtros" class="filtros" aria-label="Filtrar eventos" hidden>
+        <div class="campo">
+          <label for="categoria">Categoria</label>
+          <select id="categoria" name="categoria">
+            <option value="todas">todas as categorias</option>
+            <option value="cinema">cinema</option>
+            <option value="cultura popular">cultura popular</option>
+            <option value="exposição">exposição</option>
+            <option value="literatura">literatura</option>
+            <option value="música">música</option>
+            <option value="oficina">oficina</option>
+            <option value="teatro">teatro</option>
+          </select>
+        </div>
+
+        <div class="campo">
+          <label for="busca">Buscar</label>
+          <input id="busca" name="busca" type="search" placeholder="Título, descrição ou local" autocomplete="off">
+        </div>
+
+        <div class="caixas">
+          <label class="caixa" for="so-gratuitos">
+            <input id="so-gratuitos" name="so-gratuitos" type="checkbox">
+            Só gratuitos
+          </label>
+          <label class="caixa" for="so-semana">
+            <input id="so-semana" name="so-semana" type="checkbox">
+            Só esta semana
+          </label>
+        </div>
+
+        <button id="limpar" type="button">Limpar filtros</button>
+      </form>
+
+      <p id="contagem" class="contagem" role="status"></p>
+      <p id="resumo" class="resumo" hidden></p>
+      <p id="mensagem" role="status">Carregando eventos…</p>
       <ul id="lista" class="lista"></ul>
     </main>
   </body>

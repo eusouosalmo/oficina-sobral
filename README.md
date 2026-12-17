@@ -4,7 +4,7 @@ App construído pela turma da oficina Do Prompt ao Deploy, na Cadeia Criativa de
 
 No ar: https://eusouosalmo.github.io/oficina-sobral/
 
-O tema do app é decidido pela turma. Por enquanto a página só lista os itens de exemplo de `dados/itens.json`.
+É a agenda cultural de Sobral: os eventos de `dados/itens.json` em cartões, por ordem de data, com filtros. Os eventos são fictícios; os locais existem. A spec e os 9 tickets estão nas issues.
 
 ## Rodar
 
